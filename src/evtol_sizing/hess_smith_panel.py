@@ -114,7 +114,8 @@ def hess_smith_solve(
     cl_pressure = float(fy @ np.cos(al) - fx @ np.sin(al)) if np.ndim(fy) == 0 else float(
         np.sum(fy) * np.cos(al) - np.sum(fx) * np.sin(al)
     )
-    cm_c4 = float(np.sum((xc - 0.25) * fy - yc * fx))
+    # Standard aerodynamic pitching moment convention (nose-up positive: +fy aft of c/4 is nose-down < 0)
+    cm_c4 = -float(np.sum((xc - 0.25) * fy - yc * fx))
     return {
         "xc": xc,
         "yc": yc,

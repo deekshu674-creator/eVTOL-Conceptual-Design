@@ -1,0 +1,28 @@
+{
+  "naca6415_alpha5_200panel": {
+    "Cl": 1.4161160333864538,
+    "Cm_c4": -0.1760583238691692,
+    "Cp_min": -1.7820744762690417,
+    "kutta_residual": 1.2212453270876722e-15
+  },
+  "converged_vehicle": {
+    "MTOW_kg": 2086.574652947305,
+    "OEW_kg": 975.4116255388348,
+    "battery_mass_kg": 611.1630274084702,
+    "battery_mass_fraction": 0.2929025455883867,
+    "wing_area_m2": 15.740236400250527,
+    "wingspan_m": 11.221492378556617,
+    "rotor_disk_area_m2": 33.003721484396266,
+    "rotor_radius_m": 1.3232164618421094,
+    "hover_power_kw": 521.7809293918157,
+    "cruise_power_kw": 106.73980517872359,
+    "cruise_LD": 14.243224987429551,
+    "pack_energy_kwh": 125.2884206187364
+  },
+  "electro_thermal_isa_cooled": {
+    "final_soc_pct": 15.505192539151084,
+    "peak_c_rate": 4.202631844193895,
+    "peak_cell_temp_C": 24.883604814461563,
+    "min_terminal_voltage_V": 725.9593280788547
+  }
+}
