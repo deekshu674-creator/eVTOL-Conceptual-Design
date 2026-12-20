@@ -80,7 +80,7 @@ eVTOL-Conceptual-Design/
 ## Installation & Quick Start
 
 ```bash
-git clone https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design.git
+git clone https://github.com/deekshu674-creator/eVTOL-Conceptual-Design.git
 cd eVTOL-Conceptual-Design
 pip install -e ".[dev]"
 
@@ -137,7 +137,7 @@ See [`docs/verification.md`](docs/verification.md) for full details.
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
 - **APA Citation:**  
-  Deekshit, M. S. (2026). *eVTOL-Conceptual-Design: Coupled Hess-Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design (ORCID: https://orcid.org/0009-0009-6354-6872)
+  Deekshit, M. S. (2026). *eVTOL-Conceptual-Design: Coupled Hess-Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/eVTOL-Conceptual-Design (ORCID: https://orcid.org/0009-0009-6354-6872)
 
 - **BibTeX:**
 ```bibtex
@@ -146,7 +146,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{eVTOL-Conceptual-Design}: Coupled Hess--Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design},
+  url     = {https://github.com/deekshu674-creator/eVTOL-Conceptual-Design},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
