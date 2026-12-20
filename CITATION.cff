@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version."
+title: "eVTOL-Conceptual-Design: Coupled Hess-Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework"
+type: software
+authors:
+  - family-names: "Deekshit"
+    given-names: "M Sai"
+    email: "deekshu674@gmail.com"
+    affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0009-6354-6872"
+repository-code: "https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design"
+url: "https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design"
+abstract: >-
+  An open-source computational aerospace engineering framework for multidisciplinary
+  conceptual sizing and mission simulation of Lift+Cruise electric vertical take-off
+  and landing (eVTOL) urban air mobility (UAM) aircraft. Integrates an exact 200-panel
+  2D Hess-Smith source-vortex panel solver, 3D finite-wing/flap/stopped-rotor drag
+  polars, Glauert rotor-to-wing transition power modelling, Raymer/Roskam Class-II
+  composite mass closure, and a 1D lumped-parameter 800 V Li-ion battery pack Ohmic
+  electro-thermal ODE solver across a 7-segment ConOps mission with SC-VTOL reserves.
+keywords:
+  - "eVTOL"
+  - "urban air mobility"
+  - "aircraft conceptual design"
+  - "Hess-Smith panel method"
+  - "aerodynamic sizing"
+  - "battery electro-thermal modelling"
+  - "computational aerodynamics"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Deekshit"
+      given-names: "M Sai"
+      email: "deekshu674@gmail.com"
+      affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+      orcid: "https://orcid.org/0009-0009-6354-6872"
+  title: "eVTOL-Conceptual-Design: Coupled Hess-Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework"
+  version: "1.0.0"
+  year: 2026
+  url: "https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design"
+  license: MIT

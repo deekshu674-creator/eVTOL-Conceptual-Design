@@ -1,0 +1,31 @@
+{
+  "title": "eVTOL-Conceptual-Design: Coupled Hess-Smith Vortex-Panel, Class-II Lift+Cruise Sizing, and Battery Pack Electro-Thermal Framework",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "license": "MIT",
+  "description": "Modular Python computational framework for multidisciplinary conceptual design and electro-thermal mission analysis of Lift+Cruise eVTOL aircraft, combining a 200-panel 2D Hess-Smith source-vortex panel method, 3D stopped-rotor/flap drag polars, Class-II composite mass closure, and an 800 V Li-ion pack Ohmic electro-thermal ODE simulator.",
+  "creators": [
+    {
+      "name": "Deekshit, M Sai",
+      "affiliation": "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India",
+      "orcid": "0009-0009-6354-6872"
+    }
+  ],
+  "keywords": [
+    "aerospace engineering",
+    "eVTOL",
+    "urban air mobility",
+    "aircraft conceptual design",
+    "Hess-Smith panel method",
+    "battery electro-thermal modelling"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/m-sai-deekshit/eVTOL-Conceptual-Design",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
