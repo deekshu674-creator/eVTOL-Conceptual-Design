@@ -27,8 +27,8 @@ keywords:
   - "battery electro-thermal modelling"
   - "computational aerodynamics"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "1.0.1"
+date-released: "2026-12-23"
 preferred-citation:
   type: software
   authors:
