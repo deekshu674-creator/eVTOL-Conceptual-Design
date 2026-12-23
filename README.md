@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559820.svg)](https://doi.org/10.5281/zenodo.25559820)
 
 A modular, reproducible Python engineering framework for multidisciplinary conceptual design and mission simulation of Lift+Cruise electric vertical take-off and landing (eVTOL) urban air mobility (UAM) aircraft. The reference vehicle (**UrbanLift-4**, 5 occupants / 500 kg payload, 60 km city-to-airport sector) couples airfoil potential-flow analysis, 3D stopped-rotor/flap drag polars, dimensionally consistent Raymer/Roskam Class-II composite mass estimation, SC-VTOL reserve sizing, and a 1D lumped-parameter battery electro-thermal ODE simulator.
 
